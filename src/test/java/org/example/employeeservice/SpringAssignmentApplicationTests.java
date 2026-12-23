@@ -9,7 +9,8 @@ class SpringAssignmentApplicationTests {
     @Test
     void mainMethodStartsApplication() {
         SpringAssignmentApplication.main(new String[] {
-                "--spring.profiles.active=test"
+                "--spring.profiles.active=test",
+                "--server.port=0"
         });
     }
 
